@@ -66,7 +66,7 @@ const { results } = await resp.json();
 
 More languages (Go, PHP, Ruby, Java) are in the [getting started guide](https://docs.consensus.app/api-get-started).
 
-**More Python examples** in [`examples/`](examples/): evidence filters, RAG grounding with numbered citations, scheduled monitoring of new papers, and CSV export for systematic review screening.
+**More Python examples** in [`examples/`](examples/): evidence filters, RAG grounding, literature monitoring, CSV export, Threads, full text and citations, Library, extractions, clinical trials, and usage.
 
 ## Endpoints
 
@@ -202,7 +202,7 @@ No. This is Consensus, the AI academic search engine at consensus.app. It isn't 
 
 ## Consensus MCP
 
-Want Consensus inside Claude, ChatGPT, Cursor or Microsoft 365 Copilot instead of your own code? The Consensus MCP server gives any MCP client the same search over a remote connection:
+Want Consensus inside Claude, ChatGPT or Microsoft 365 Copilot instead of your own code? The Consensus MCP server gives any MCP client the same search over a remote connection:
 
 ```
 https://mcp.consensus.app/mcp
